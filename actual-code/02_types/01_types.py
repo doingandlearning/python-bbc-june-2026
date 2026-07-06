@@ -5,7 +5,7 @@ print(type(my_favourite_number)) # int -> integer -> whole number
 my_favourite_number = 4.2
 print(my_favourite_number)
 print(type(my_favourite_number)) # float -> decimal
-my_favourite_number  # dunder method (double underscore)
+# my_favourite_number  # dunder method (double underscore)
 
 print(my_favourite_number + 1)
 print(my_favourite_number - 1)
