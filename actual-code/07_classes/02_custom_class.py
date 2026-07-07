@@ -29,7 +29,7 @@ class WebUser:
     print(f"Hi {other.name}! It's nice to meet you. I'm {self.name}.")
 
 user3 = WebUser("Olivia", "Data analyst", "Spark", ["SQL", "Python", "Tableau"])
-print(user3.)
+print(user3)
 user3.introduce()
 
 user4 = WebUser("Kwannie", "SWE", "Spark Team", interests=["continuous improvement"]) 
@@ -108,3 +108,22 @@ article1.record_view()
 
 print(f"{article1.headline} has {article1.views} views")
 print(f"{article2.headline} is a long read: {article2.is_long_read()}")
+
+
+class ThreeDPrint:
+  def __init__(self, model_name, material, print_time_hours):
+    self.model_name = model_name
+    self.material = material
+    self.print_time_hours = print_time_hours
+    self.is_printed = False
+
+  def __str__(self):
+    status = "Printed" if self.is_printed else "Not printed"
+    return f"{self.model_name} ({self.material}) - {status}"
+
+  def start_print(self):
+    if self.is_printed:
+      print(f"{self.model_name} has already been printed.")
+    else:
+      print(f"Starting print of {self.model_name} using {self.material}. Estimated time: {self.print_time_hours} hours.")
+      self.is_printed = True
