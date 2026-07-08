@@ -140,6 +140,17 @@ requests==2.31.0
 
 ---
 
+## 6A. Add a .gitignore
+
+Add a .gitignore with at least these things to ignore:
+
+```txt
+.venv
+__pycache__
+```
+
+---
+
 ## 7. Recreate Environment (New Machine / Teammate)
 
 Open project in VS Code, then:
