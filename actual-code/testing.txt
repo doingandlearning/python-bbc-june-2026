@@ -1,0 +1,6 @@
+phone
+headphones
+laptop
+monitor
+camera
+coaster
