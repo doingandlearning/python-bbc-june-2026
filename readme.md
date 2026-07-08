@@ -4,7 +4,7 @@
 - Instructor: Kevin Cunningham
   - [Email](mailto:kevin@kevincunningham.co.uk)
   - [My website](https://kevincunningham.co.uk)
-- [Feedback link]()
+- [Feedback link](https://forms.office.com/e/gLsYC7LG72)
 
 ## Timings:
 
