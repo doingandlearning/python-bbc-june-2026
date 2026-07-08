@@ -20,3 +20,8 @@
 # total = number_one + number_two
 
 # print(f"Your numbers add up to {number_one + number_two}")
+
+# Ask the user to input two strings (e.g., first name and last name)
+# Use the + operator to concatenate the strings together
+# Display the combined result
+# Show the type of the concatenated value

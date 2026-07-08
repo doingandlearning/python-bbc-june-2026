@@ -13,7 +13,9 @@ user_one = {
   "location": "Preston",
   "team": "Sport team data",
   "experience": "3 years",
-  "previous_roles": ["Juggler", "Professional footballer"]
+  "previous_roles": ["Juggler", "Professional footballer"],
+  2: "",
+  (0,1): ""
 }
 user_two = {
   "name": "Dan",
