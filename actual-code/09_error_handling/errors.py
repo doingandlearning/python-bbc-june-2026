@@ -1,0 +1,2 @@
+class BBCNumberExceedsLimitError(Exception):
+  pass
